@@ -1,23 +1,23 @@
 {
   "name": "Mi Biblioteca",
-  "short_name": "Mi Biblioteca",
-  "description": "Tu biblioteca personal de mangas, manhwas, manhuas, webtoons y cómics.",
+  "short_name": "Biblioteca",
+  "description": "Mi biblioteca personal de mangas y cómics",
   "lang": "es",
-  "start_url": "./mi-biblioteca.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#f8f2ef",
-  "theme_color": "#f8f2ef",
+  "theme_color": "#8f82ef",
   "icons": [
     {
-      "src": "./icons/icon-192.png",
+      "src": "./icon-192-1.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icons/icon-512.png",
+      "src": "./icon-512-1.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
