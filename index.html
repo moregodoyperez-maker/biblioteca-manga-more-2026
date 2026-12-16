@@ -218,6 +218,6 @@ else if(t.id=='chin')setCh(t.dataset.id,t.value);
 else if(t.dataset.f){F[t.dataset.f]=t.dataset.f=='mr'?+t.value:t.value;render()}});
 document.addEventListener('input',e=>{const t=e.target;if(t.id=='q'){F.q=t.value;if(V=='stats')V='lib';render()}else if(t.dataset.li!=null)fl[+t.dataset.li][t.dataset.lk]=t.value});
 (async()=>{const d=await load();if(d&&Array.isArray(d.items)){S=Object.assign(S,d);S.items.forEach(m=>{m.alts=m.alts||[];m.genres=m.genres||[];m.links=m.links||[]})}
-try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}theme();render();if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});})();
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}theme();render();if('serviceWorker' in navigator)navigator.serviceWorker.register('service-worker.js').catch(()=>{});})();
 
 </script></body></html>
